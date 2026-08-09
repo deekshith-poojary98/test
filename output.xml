@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.9 on darwin)" generated="2026-08-09T09:23:49.195528" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/Users/deekshithpoojary/Desktop/OrangeHRM/tests">
+<suite id="s1-s1" name="Login" source="/Users/deekshithpoojary/Desktop/OrangeHRM/tests/login.robot">
+<test id="s1-s1-t1" name="Login with valid creds" line="16">
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>value=5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-08-09T09:23:49.977922" elapsed="0.000122"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-09T09:23:49.978245" level="WARN">Selenium Speed set to 2s</msg>
+<arg>message=Selenium Speed set to 2s</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-09T09:23:49.978121" elapsed="0.000172"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-08-09T09:23:49.978450" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>url=${URL}</arg>
+<arg>browser=${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-08-09T09:23:49.978356" elapsed="14.328973"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-09T09:24:04.310262" level="WARN">Browser launched</msg>
+<arg>message=Browser launched</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-09T09:24:04.308814" elapsed="0.001676"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-08-09T09:24:04.310668" elapsed="5.341250"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-09T09:24:09.652770" level="WARN">Browser window maximized</msg>
+<arg>message=Browser window maximized</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-09T09:24:09.652242" elapsed="0.000659"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-09T09:24:10.653912" level="INFO">Slept 1 second.</msg>
+<arg>time_=1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-09T09:24:09.653063" elapsed="1.000998"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-08-09T09:24:10.654340" elapsed="5.087131"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-09T09:24:15.742124" level="WARN">Browser closed</msg>
+<arg>message=Browser closed</arg>
+<arg>level=WARN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-09T09:24:15.741755" elapsed="0.000467"/>
+</kw>
+<doc>This test case validates login functionality with valid creds</doc>
+<status status="PASS" start="2026-08-09T09:23:49.977342" elapsed="25.765057"/>
+</test>
+<doc>Login functionality test file</doc>
+<status status="PASS" start="2026-08-09T09:23:49.207316" elapsed="26.535575"/>
+</suite>
+<status status="PASS" start="2026-08-09T09:23:49.195975" elapsed="26.547397"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="1" fail="0" skip="0">Tests</stat>
+<stat name="Login" id="s1-s1" pass="1" fail="0" skip="0">Tests.Login</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-08-09T09:23:49.978245" level="WARN">Selenium Speed set to 2s</msg>
+<msg time="2026-08-09T09:24:04.310262" level="WARN">Browser launched</msg>
+<msg time="2026-08-09T09:24:09.652770" level="WARN">Browser window maximized</msg>
+<msg time="2026-08-09T09:24:15.742124" level="WARN">Browser closed</msg>
+</errors>
+</robot>

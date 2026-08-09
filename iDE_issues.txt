@@ -1,0 +1,14 @@
+1. package names need to be acurate, no partial matching search is done
+2. Pass badge in green in reports page is not needed
+3. when i run the file from my explore page, i dont see any execution logs.
+4. i have opned this txt file and i clicked on RUN button at the top and it started running the robot file in test folder
+5. execution logs are coming but its hidden behind the opened files, if i close all files i can see execution logs screen
+6. stop looks squeezed
+7. need auto file save option
+8. the file outline that shows at the bottom of the explorer doesnt show proper data, can be improved
+9. when i try to write a section like "*** Key". i will get the suggestion "*** Keywords ***" and i hit tab, as a user i expect "*** Keywords ***" but i get "*** *** Keywords ***"
+10. Need way to set how many space for 1 tab
+11. constants like "for, if, while, in, as etc" are getting highlighted when in writing [Documentation]
+12. currently i can see that the library kewwords are suggested, but would nice to see the libraries keywords page so that i will know what are available
+13. and also it should suggest the variables, texts etc that are already present in the file. if file has text named "John" or varibale ${age} then it should suggest me if im writing them again, that makes me type faster
+14. when i wrtie a keyword for example "Open browser" and i hit tab now u should suggest me the list of arguments that keyword can take, it takes url, browser etc. i will quickly use my arrow key to selct one among them, lets say i selct url then in the editor it should come are url=<here will add url>
