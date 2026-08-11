@@ -6,6 +6,7 @@ Library          OperatingSystem
 Library          FileWatcher
 
 
+
 *** Variables ***
 ${URL}      https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
 ${BROWSER}      chrome
@@ -17,7 +18,7 @@ Login with valid creds
     [Documentation]    This test case validates login functionality with valid creds
     Open Browser    url=${URL}    browser=${BROWSER}
     Maximize Browser Window
-    Sleep   time_=5s
     Close Browser
-    Fail    msg="Failed on purpose"
+    ${num}=     Evaluate   expression=random.randint(1,10)  modules=random
+    Sleep       time_=5s
     
